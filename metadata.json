@@ -1,0 +1,6 @@
+{
+  "name": "examManta",
+  "description": "Aplikasi pengamanan ujian berbasis Android (Exam Lockdown Browser untuk Moodle) dengan pengecekan konektivitas, mode offline/online, log kecurangan, dan panel admin terpusat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
